@@ -1,0 +1,14 @@
+{
+  "name": "exprex",
+  "version": "1.0.0",
+  "description": "escriban lo que quieran ",
+  "main": ".js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "sebastian",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
